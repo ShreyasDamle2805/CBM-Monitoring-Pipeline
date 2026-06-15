@@ -23,29 +23,6 @@ Machine Data Generator
 * Grafana
 * Docker
 
-## Project Structure
-
-CBM-Monitoring-Pipeline
-
-├── kafka
-│   ├── producer.py
-│   └── kafka-compose.yml
-│
-├── spark
-│   ├── spark_test.py
-│   ├── spark_stream_consumer.py
-│   └── spark_processor.py
-│
-├── influxdb
-│   ├── influx_writer.py
-│   └── influx-compose.yml
-│
-├── grafana
-│   └── grafana-compose.yml
-│
-├── requirements.txt
-└── README.md
-
 ## Features
 
 * Simulated machine telemetry generation
