@@ -2,3 +2,4 @@ kafka-python
 pyspark
 findspark
 influxdb-client
+python-dotenv

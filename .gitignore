@@ -1,0 +1,5 @@
+spark/.env
+spark/__pycache__/
+
+__pycache__/
+*.pyc
